@@ -38,6 +38,10 @@ github = "lindell/multi-gitter"
 use_max_tag = true
 prefix = "v"
 
+[python-djlint]
+source = "pypi"
+pypi = "djlint"
+
 [rewrk]
 source = "github"
 github = "lnx-search/rewrk"
