@@ -16,7 +16,7 @@ runs:
     # the hook environments and the Go toolchain prek downloads for the pkglint
     # hook -- the build user's own $HOME wouldn't be restored into or saved from.
     - name: Install prek
-      uses: j178/prek-action@ffc18817213fd6a7359ef0c4a8f3bcbc1590bee2 # ratchet:j178/prek-action@v3.1.2
+      uses: j178/prek-action@a823005f58e444f53aa44082571ac2cc45c38a87 # ratchet:j178/prek-action@v3.1.3
       env:
         PREK_HOME: ${{ runner.temp }}/prek
       with:
